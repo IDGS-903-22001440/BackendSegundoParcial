@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Este archivo se usa en el proceso de publicación y empaquetado del proyecto web. Para personalizar el comportamiento de este proceso,
+edite el archivo MSBuild. Visite https://go.microsoft.com/fwlink/?LinkID=208121 para obtener más información. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <History>True|2025-11-09T03:13:28.1697686Z||;True|2025-11-08T18:58:53.0553333-06:00||;True|2025-11-08T18:04:43.5897282-06:00||;False|2025-11-08T17:57:03.3047088-06:00||;False|2025-11-08T17:49:58.6668942-06:00||;False|2025-11-08T17:40:27.4382159-06:00||;False|2025-11-08T17:35:39.0695332-06:00||;False|2025-11-08T17:33:45.9305677-06:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="Connection">
+      <Value>Server=tcp:examen222.database.windows.net,1433%3bInitial Catalog=SegundoParcialDB%3bPersist Security Info=False%3bUser ID=adminuser%3bPassword=estefi222%40%3bMultipleActiveResultSets=False%3bEncrypt=True%3bTrustServerCertificate=False%3bConnection Timeout=30%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|c:\\users\\ianaq\\source\\repos\\segundoparcial\\segundoparcial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|solutionrelative:segundoparcial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|c:\\users\\ianaq\\source\\repos\\segundoparcial\\segundoparcial\\migrations\\20251108225643_inicialazure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|solutionrelative:segundoparcial\\migrations\\20251108225643_inicialazure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|c:\\users\\ianaq\\source\\repos\\segundoparcial\\segundoparcial\\controllers\\participantescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|solutionrelative:segundoparcial\\controllers\\participantescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|c:\\users\\ianaq\\source\\repos\\segundoparcial\\segundoparcial\\migrations\\20251107195242_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|solutionrelative:segundoparcial\\migrations\\20251107195242_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|c:\\users\\ianaq\\source\\repos\\segundoparcial\\segundoparcial\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|solutionrelative:segundoparcial\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|c:\\users\\ianaq\\source\\repos\\segundoparcial\\segundoparcial\\models\\participantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|solutionrelative:segundoparcial\\models\\participantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|c:\\users\\ianaq\\source\\repos\\segundoparcial\\segundoparcial\\segundoparcial.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|solutionrelative:segundoparcial\\segundoparcial.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|c:\\users\\ianaq\\source\\repos\\segundoparcial\\segundoparcial\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|solutionrelative:segundoparcial\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|c:\\users\\ianaq\\source\\repos\\segundoparcial\\segundoparcial\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B8DF35-17F0-4474-B1CD-E4C0D44761BD}|SegundoParcial\\SegundoParcial.csproj|solutionrelative:segundoparcial\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251108225643_InicialAzure.cs",
+              "DocumentMoniker": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Migrations\\20251108225643_InicialAzure.cs",
+              "RelativeDocumentMoniker": "SegundoParcial\\Migrations\\20251108225643_InicialAzure.cs",
+              "ToolTip": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Migrations\\20251108225643_InicialAzure.cs",
+              "RelativeToolTip": "SegundoParcial\\Migrations\\20251108225643_InicialAzure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T22:56:43.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251107195242_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Migrations\\20251107195242_Inicial.cs",
+              "RelativeDocumentMoniker": "SegundoParcial\\Migrations\\20251107195242_Inicial.cs",
+              "ToolTip": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Migrations\\20251107195242_Inicial.cs",
+              "RelativeToolTip": "SegundoParcial\\Migrations\\20251107195242_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:52:42.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\appsettings.json",
+              "RelativeDocumentMoniker": "SegundoParcial\\appsettings.json",
+              "ToolTip": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\appsettings.json",
+              "RelativeToolTip": "SegundoParcial\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-07T19:51:48.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "SegundoParcial\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\WeatherForecast.cs",
+              "RelativeToolTip": "SegundoParcial\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:51:46.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SegundoParcial.http",
+              "DocumentMoniker": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\SegundoParcial.http",
+              "RelativeDocumentMoniker": "SegundoParcial\\SegundoParcial.http",
+              "ToolTip": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\SegundoParcial.http",
+              "RelativeToolTip": "SegundoParcial\\SegundoParcial.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-07T19:51:45.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Program.cs",
+              "RelativeDocumentMoniker": "SegundoParcial\\Program.cs",
+              "ToolTip": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Program.cs",
+              "RelativeToolTip": "SegundoParcial\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:51:17.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ParticipantesController.cs",
+              "DocumentMoniker": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Controllers\\ParticipantesController.cs",
+              "RelativeDocumentMoniker": "SegundoParcial\\Controllers\\ParticipantesController.cs",
+              "ToolTip": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Controllers\\ParticipantesController.cs",
+              "RelativeToolTip": "SegundoParcial\\Controllers\\ParticipantesController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:50:19.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Participantes.cs",
+              "DocumentMoniker": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Models\\Participantes.cs",
+              "RelativeDocumentMoniker": "SegundoParcial\\Models\\Participantes.cs",
+              "ToolTip": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Models\\Participantes.cs",
+              "RelativeToolTip": "SegundoParcial\\Models\\Participantes.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:49:36.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SegundoParcial\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ianaq\\source\\repos\\SegundoParcial\\SegundoParcial\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SegundoParcial\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:48:37.251Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
